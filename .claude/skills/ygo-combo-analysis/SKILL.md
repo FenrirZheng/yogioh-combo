@@ -17,13 +17,13 @@ Use the bundled `ygodb.py` script (lives next to this skill) to pull from db.yug
 
 ```bash
 # Single card (you need the cid — get it from user's URL or search first)
-python3 ~/.claude/skills/ygo-combo-analysis/ygodb.py --cid 20732
+python3 .claude/skills/ygo-combo-analysis/ygodb.py --cid 20732
 
 # Find cid by name
-python3 ~/.claude/skills/ygo-combo-analysis/ygodb.py --search "Spenta"
+python3 .claude/skills/ygo-combo-analysis/ygodb.py --search "Spenta"
 
 # Bulk fetch an entire archetype into markdown (best for combo work)
-python3 ~/.claude/skills/ygo-combo-analysis/ygodb.py --bulk "Magistus" --output /tmp/magistus.md
+python3 .claude/skills/ygo-combo-analysis/ygodb.py --bulk "Magistus" --output /tmp/magistus.md
 ```
 
 The bulk markdown includes: attribute, level/rank/link rating, link arrows, ATK/DEF, type, spell/trap type, full effect text, printings, official URL.
